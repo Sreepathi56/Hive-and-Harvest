@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env.local
+.next/
+*.tsbuildinfo
+server/data/*.sqlite
+server/data/*.sqlite-shm
+server/data/*.sqlite-wal
